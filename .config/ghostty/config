@@ -1,5 +1,5 @@
 # Visuals
-theme = Github
+theme = Catppuccin Latte
 font-family = JetBrains Mono
 font-size = 15
 unfocused-split-opacity = 1
